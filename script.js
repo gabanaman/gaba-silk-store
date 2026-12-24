@@ -4,7 +4,7 @@
   2) Replace the UPI ID with your verified merchant/personal UPI ID.
   3) Edit the PRODUCTS list with your real items, prices and photo file names.
 */
-const STORE_WHATSAPP = "91XXXXXXXXXX"; // Example format: 919876543210
+const STORE_WHATSAPP = "918168377466"; // Example format: 919876543210
 const STORE_UPI_ID = "yourupi@bank";   // Replace with your verified UPI ID
 const STORE_NAME = "Gaba Silk Store";
 
