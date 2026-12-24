@@ -19,3 +19,13 @@
     color: #bd8735;
     letter-spacing: 3px;
 }
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
