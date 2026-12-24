@@ -95,11 +95,3 @@ document.getElementById("upiCheckout").addEventListener("click",upiPay);
 document.getElementById("contactWhatsApp").addEventListener("click",()=>{if(validWhatsApp())window.open(`https://wa.me/${STORE_WHATSAPP}?text=${encodeURIComponent("Hello Gaba Silk Store, I would like to know more about your collection.")}`,"_blank");});
 document.getElementById("year").textContent=new Date().getFullYear();
 renderProducts();updateCart();
-
-document.addEventListener("DOMContentLoaded", function() {
-    const logo = document.querySelector(".logo");
-
-    logo.addEventListener("click", function() {
-        logo.classList.toggle("active");
-    });
-});
