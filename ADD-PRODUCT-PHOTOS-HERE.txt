@@ -1,0 +1,1 @@
+Place your product photos in this folder, then update the image paths in script.js.
