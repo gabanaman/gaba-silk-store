@@ -5,7 +5,7 @@
   3) Edit the PRODUCTS list with your real items, prices and photo file names.
 */
 const STORE_WHATSAPP = "918168377466"; // Example format: 919876543210
-const STORE_UPI_ID = "yourupi@bank";   // Replace with your verified UPI ID
+const STORE_UPI_ID = "8950669979@okbizaxis";   // Replace with your verified UPI ID
 const STORE_NAME = "Gaba Silk Store";
 
 const PRODUCTS = [
