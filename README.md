@@ -10,7 +10,7 @@ A simple, responsive starter storefront. It includes product categories, search,
 
 ## IMPORTANT: Set your details before publishing
 Open `script.js` in a text editor and change:
-1. `STORE_WHATSAPP = "91XXXXXXXXXX"` to your WhatsApp number in international format, with 91 and no + or spaces. Example: `919876543210`.
+1. `STORE_WHATSAPP = "918168377466"` to your WhatsApp number in international format, with 91 and no + or spaces. Example: `919876543210`.
 2. `STORE_UPI_ID = "yourupi@bank"` to your verified UPI ID.
 3. Edit the `PRODUCTS` list. Replace sample names, descriptions and prices with your real products.
 
