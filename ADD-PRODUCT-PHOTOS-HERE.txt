@@ -1,19 +1,1 @@
 Place your product photos in this folder, then update the image paths in script.js.
-.logo {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    color: #74152b;
-    font-family: Georgia, serif;
-}
-
-.logo span {
-    font-size: 32px;
-    font-weight: bold;
-}
-
-.logo small {
-    font-size: 14px;
-    color: #bd8735;
-    letter-spacing: 3px;
-}
