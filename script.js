@@ -10,7 +10,7 @@ const STORE_NAME = "Gaba Silk Store";
 
 const PRODUCTS = [
   {id:1,name:"Printed Unstitched Suit",category:"suits",price:1499,description:"Three-piece printed fabric set",image:"",tag:"Popular"},
-  {id:2,name:"Elegant Unstitched Suit",category:"suits",price:1899,description:"Elegant suit fabric collection",image:"images/suit1.jpg",tag:"New"},
+  {id:2,name:"Elegant Unstitched Suit",category:"suits",price:1899,description:"Elegant suit fabric collection",image:"images/suit1.jpeg",tag:"New"},
   {id:3,name:"Everyday Unstitched Suit",category:"suits",price:1199,description:"Comfortable everyday fabric",image:"",tag:""},
   {id:4,name:"Premium Unstitched Suit",category:"suits",price:2299,description:"Premium occasion-wear fabric",image:"",tag:""},
   {id:5,name:"Men's Formal Shirt",category:"mens",price:999,description:"Smart formal shirt",image:"",tag:"Popular"},
